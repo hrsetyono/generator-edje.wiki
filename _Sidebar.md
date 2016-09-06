@@ -1,8 +1,8 @@
 **OVERVIEW**
 
-1. [Home](https://github.com/hrsetyono/edje/wiki)
-1. [Installation](https://github.com/hrsetyono/edje/wiki#installation)
-1. [Usage](https://github.com/hrsetyono/edje/wiki#usage)
+1. [Home](https://github.com/hrsetyono/generator-edje/wiki)
+1. [Installation](https://github.com/hrsetyono/generator-edje/wiki#installation)
+1. [Usage](https://github.com/hrsetyono/generator-edje/wiki#usage)
 
 **TEMPLATE**
 
