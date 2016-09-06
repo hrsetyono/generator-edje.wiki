@@ -5,9 +5,9 @@ Template generator for [Edje framework](https://github.com/hrsetyono/edje), powe
 Currently available templates are:
 
 - HTML
-- [WordPress](https://github.com/hrsetyono/generator-edje/wiki/WordPress) (comes with full WP installation)
+- [WordPress](WordPress) (comes with full WP installation)
 - WooCommerce (comes with full WP installation)
-- [Email](https://github.com/hrsetyono/generator-edje/wiki/Email)
+- [Email](Email)
 
 
 ## Installation
