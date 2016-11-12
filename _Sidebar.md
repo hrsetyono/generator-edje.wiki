@@ -8,6 +8,7 @@
 
 1. [Introduction](WordPress)
 1. [Infinite Scrolling](Jetpack-Infinite-Scroll)
+1. [Multisite](WordPress-Multisite)
 
 **EMAIL**
 
