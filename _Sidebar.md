@@ -4,7 +4,11 @@
 1. [Installation](https://github.com/hrsetyono/generator-edje/wiki#installation)
 1. [Getting Started](https://github.com/hrsetyono/generator-edje/wiki#getting-started)
 
-**TEMPLATE**
+**WORDPRESS**
 
-1. [WordPress](WordPress)
-1. [Email](Email)
+1. [Introduction](WordPress)
+1. [Infinite Scrolling](Jetpack-Infinite-Scroll)
+
+**EMAIL**
+
+1. [Introduction](Email)
