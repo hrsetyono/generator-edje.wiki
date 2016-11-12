@@ -1,5 +1,3 @@
-## Jetpack Infinite Scroll
-
 Infinite Scroll (auto-load post when scrolling) can be done very easily using [Jetpack](https://jetpack.com/support/infinite-scroll/) plugin. But it won't work outside the box with our theme. Here's what you should add to use it:
 
 1. Install and Activate Jetpack's Infinite Scroll module
