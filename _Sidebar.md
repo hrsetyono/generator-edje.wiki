@@ -7,8 +7,9 @@
 **WORDPRESS**
 
 1. [Introduction](WordPress)
-1. [Infinite Scrolling](Jetpack-Infinite-Scroll)
 1. [Multisite](WordPress-Multisite)
+1. [(Jetpack) Infinite Scrolling](Jetpack-Infinite-Scroll)
+1. [(Jetpack) Share Buttons](Jetpack-Share-Buttons)
 
 **EMAIL**
 
