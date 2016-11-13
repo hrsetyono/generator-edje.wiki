@@ -2,7 +2,7 @@ Jetpack included the [social media buttons](https://jetpack.com/support/sharing/
 
 ### LINE Chat
 
-![Jetpack Share - Line Black](http://cdn.setyono.net/edje-generator/line-icon.png)
+![Jetpack Share - Line Black](http://cdn.setyono.net/edje-generator/line.png)
 
     http://line.me/R/msg/text/?%post_title%%0D%0A%post_url%
 
