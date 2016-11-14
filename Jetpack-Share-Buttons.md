@@ -1,5 +1,7 @@
 Jetpack included the [social media buttons](https://jetpack.com/support/sharing/) to share your content. The options are limited, luckily we can add our own button. Here are the common ones.
 
+**ALERT**: Please do not link our image in the setup, we might move this image anytime.
+
 ### LINE Chat
 
 ![Jetpack Share - Line](http://cdn.setyono.net/edje-generator/line.png)
