@@ -8,7 +8,7 @@ Jetpack included the [social media buttons](https://jetpack.com/support/sharing/
 
 Download icon: [Dark](http://cdn.setyono.net/edje-generator/line.png) | [Light](http://cdn.setyono.net/edje-generator/line-white.png)
 
-### Weibo
+### Weibo (Chinese Twitter)
 
 ![Jetpack Share - Weibo](http://cdn.setyono.net/edje-generator/weibo.png)
 
@@ -17,3 +17,11 @@ Download icon: [Dark](http://cdn.setyono.net/edje-generator/line.png) | [Light](
 Download icon: [Dark](http://cdn.setyono.net/edje-generator/weibo.png) | [Light](http://cdn.setyono.net/edje-generator/weibo-white.png)
 
 [Thanks to Duncan](https://blog.duncanworthy.me/misc/how-to-add-chinese-social-media-sharing-links-on-wordpress/)
+
+### RenRen (Chinese FB)
+
+![Jetpack Share - RenRen](http://cdn.setyono.net/edje-generator/renren.png)
+
+    http://t.163.com/article/user/checkLogin.do?link=%post_url%&info=%post_title%
+
+Download icon: [Dark](http://cdn.setyono.net/edje-generator/renren.png) | [Light](http://cdn.setyono.net/edje-generator/renren-white.png)
