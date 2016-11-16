@@ -1,20 +1,8 @@
-Infinite Scroll (auto-load post when scrolling) can be done very easily using [Jetpack](https://jetpack.com/support/infinite-scroll/) plugin. But it won't work outside the box with our theme. Here's what you should add to use it:
+Infinite Scroll (auto-load post when scrolling) can be done very easily using [Jetpack](https://jetpack.com/support/infinite-scroll/) plugin. But it won't work outside the box with our theme. Here's what you need to modify:
 
-1. Install and Activate Jetpack's Infinite Scroll module
+1. Install and Activate Jetpack's Infinite Scroll module.
 
-1. Add ID to [Posts Wrapper](https://github.com/hrsetyono/generator-edje/blob/master/templates/wordpress/views/index.twig#) and [Main Footer](https://github.com/hrsetyono/generator-edje/blob/master/templates/wordpress/views/layout.twig).
-
-  ```twig
-{# index.twig #}
-<h-row class="post-row">
-<h-column class="post-col" id="content">
-...
-
-
-{# layout.twig #}
-<footer class="main-footer" id="main-footer">
-...
-```
+1. Set your Post container's ID to "content". The container is the direct parent of your loop.
 
 1. Add theme support and the function to render scrolled posts. This assumes you haven't modified "[_posts.twig](https://github.com/hrsetyono/generator-edje/blob/master/templates/wordpress/views/partials/_posts.twig)". As long as it only contans the **for** loop, it should work.
 
@@ -23,7 +11,6 @@ Infinite Scroll (auto-load post when scrolling) can be done very easily using [J
 
   add_theme_support('infinite-scroll', array(
     'footer' => 'main-footer',
-    'container' => 'content',
     'render' => 'my_infinite_scroll_render',
     'posts_per_page' => false
   ) );
@@ -36,9 +23,26 @@ Infinite Scroll (auto-load post when scrolling) can be done very easily using [J
 
 Parameters:
 
-- **footer** - Footer's ID to create fixed footer since you won't be able to see the real one due to auto-load.
-- **container** - Posts Container's ID to specify where to add new posts.
+- **footer** - ID of your Footer. A fixed footer will be generated that follow your footer's width.
 - **render** - The function called to render the new posts.
 - **posts_per_page** - Optional. If not specified, Jetpack will override your "posts_per_page" to 7.
 
 Done! Now try scrolling in your posts list.
+
+## Advanced Usage
+
+### Create Custom Footer
+
+Add extra parameter to the "theme_support" code.
+
+```php
+add_theme_support('infinite-scroll', array(
+  ...
+  'footer_callback' => 'my_infinite_scroll_footer', 
+  ...
+) );
+
+function my_infinite_scroll_footer() {
+  Timber::render('_footer.twig');
+}
+```
