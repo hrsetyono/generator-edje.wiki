@@ -2,7 +2,7 @@ Infinite Scroll (auto-load post when scrolling) can be done very easily using [J
 
 1. Install and Activate Jetpack's Infinite Scroll module.
 
-1. Set your Post container's ID to "content". The container is the direct parent of your loop.
+1. Set your Post container's ID to "**content**". The container is the direct parent of your loop.
 
 1. Add theme support and the function to render scrolled posts. This assumes you haven't modified "[_posts.twig](https://github.com/hrsetyono/generator-edje/blob/master/templates/wordpress/views/partials/_posts.twig)". As long as it only contans the **for** loop, it should work.
 
