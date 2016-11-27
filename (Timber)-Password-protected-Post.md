@@ -8,7 +8,11 @@ add_filter('timber/post/content/show_password_form_for_protected', function($may
 });
 ```
 
-That's it! If you want to customize the form, add a filter to specify which template to render
+That's it!
+
+### Customize the Password Form
+
+Add this filter to specify which template to render. Note that password form only replace `{{ post.content }}` part.
 
 ```php
 // functions.php
