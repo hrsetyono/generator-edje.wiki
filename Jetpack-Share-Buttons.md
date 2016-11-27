@@ -12,18 +12,18 @@ Download icon: [Color](http://cdn.setyono.net/edje-generator/line-color.png) | [
 
 ### Weibo (Chinese Twitter)
 
-![Jetpack Share - Weibo](http://cdn.setyono.net/edje-generator/weibo.png)
+![Jetpack Share - Weibo](http://cdn.setyono.net/edje-generator/weibo-color.png)
 
     http://service.weibo.com/share/share.php?url=%post_url%&title=%post_title%
 
-Download icon: [Dark](http://cdn.setyono.net/edje-generator/weibo.png) | [Light](http://cdn.setyono.net/edje-generator/weibo-white.png)
+Download icon: [Color](http://cdn.setyono.net/edje-generator/weibo-color.png) | [Dark](http://cdn.setyono.net/edje-generator/weibo.png) | [Light](http://cdn.setyono.net/edje-generator/weibo-white.png)
 
 [Thanks to Duncan](https://blog.duncanworthy.me/misc/how-to-add-chinese-social-media-sharing-links-on-wordpress/)
 
 ### RenRen (Chinese FB)
 
-![Jetpack Share - RenRen](http://cdn.setyono.net/edje-generator/renren.png)
+![Jetpack Share - RenRen](http://cdn.setyono.net/edje-generator/renren-color.png)
 
     http://t.163.com/article/user/checkLogin.do?link=%post_url%&info=%post_title%
 
-Download icon: [Dark](http://cdn.setyono.net/edje-generator/renren.png) | [Light](http://cdn.setyono.net/edje-generator/renren-white.png)
+Download icon: [Color](http://cdn.setyono.net/edje-generator/renren-color.png) | [Dark](http://cdn.setyono.net/edje-generator/renren.png) | [Light](http://cdn.setyono.net/edje-generator/renren-white.png)
