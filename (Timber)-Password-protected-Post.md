@@ -23,7 +23,7 @@ add_filter('timber/post/content/password_form', function($form, $post){
 ```
 
 ```twig
-// views/password-form.twig
+{# views/password-form.twig #}
 
 <p>Fill in your password to access our content. Contact Us for help.</p>
 
