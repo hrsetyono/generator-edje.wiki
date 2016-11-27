@@ -25,11 +25,13 @@ add_filter('timber/post/content/password_form', function($form, $post){
 ```twig
 {# views/password-form.twig #}
 
-<p>Fill in your password to access our content. Contact Us for help.</p>
+<form action="{{ site.link }}/wp-login.php?action=postpass" class="post-password-form" method="post">
+  <p>Fill in your password to access our content. Contact Us for help.</p>
 
-<form class="post-password-form" action="{{ site.link }}/wp-login.php?action=postpass" method="post">
-  <label for="pwbox-{{ post.ID }}">Password:</label>
-  <input type="password"  name="post_password" id="pwbox-{{ post.ID }}" placeholder="Password" maxlength="20">
-  <input type="submit" value="Submit">
+  <p>
+    <label for="pwbox-{{ post.id }}">Password: <input name="post_password" id="pwbox-{{ post.id }}" type="password" maxlength="20">
+    </label>
+    <input type="submit" name="Submit" value="Enter">
+  </p>
 </form>
 ```
