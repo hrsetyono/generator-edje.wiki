@@ -27,7 +27,7 @@ add_filter('timber/post/content/password_form', function($form, $post){
 
 <p>Fill in your password to access our content. Contact Us for help.</p>
 
-<form action="{{ site.link }}/wp-login.php?action=postpass" method="post">
+<form class="post-password-form" action="{{ site.link }}/wp-login.php?action=postpass" method="post">
   <label for="pwbox-{{ post.ID }}">Password:</label>
   <input type="password"  name="post_password" id="pwbox-{{ post.ID }}" placeholder="Password" maxlength="20">
   <input type="submit" value="Submit">
