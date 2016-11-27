@@ -4,11 +4,11 @@ Jetpack included the [social media buttons](https://jetpack.com/support/sharing/
 
 ### LINE Chat
 
-![Jetpack Share - Line](http://cdn.setyono.net/edje-generator/line.png)
+![Jetpack Share - Line](http://cdn.setyono.net/edje-generator/line-color.png)
 
     http://line.me/R/msg/text/?%post_title%%0D%0A%post_url%
 
-Download icon: [Dark](http://cdn.setyono.net/edje-generator/line.png) | [Light](http://cdn.setyono.net/edje-generator/line-white.png)
+Download icon: [Color](http://cdn.setyono.net/edje-generator/line-color.png) | [Dark](http://cdn.setyono.net/edje-generator/line.png) | [Light](http://cdn.setyono.net/edje-generator/line-white.png)
 
 ### Weibo (Chinese Twitter)
 
