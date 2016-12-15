@@ -12,6 +12,7 @@
 1. [(Timber) Password-protected Post]((Timber)-Password-protected-Post)
 1. [(Jetpack) Infinite Scrolling](Jetpack-Infinite-Scroll)
 1. [(Jetpack) Share Buttons](Jetpack-Share-Buttons)
+1. [(Jetpack) Carousel](Jetpack-Carousel)
 
 **EMAIL**
 
