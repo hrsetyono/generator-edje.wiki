@@ -22,6 +22,8 @@ The installed coding standards are MySource, PEAR, PHPCompatibility, PHPCS, PSR1
 1. Done, if there's problem with your code, it will show it in table format like:
 
 ```
+> phpcs --standard=PHPCompatibility my-app --runtime-set testVersion 5.3
+
 FILE: ...uments\my-app\test.php
 ----------------------------------------------------------------------
 FOUND 1 ERROR AFFECTING 1 LINE
