@@ -18,8 +18,12 @@ I always set new virtual host for each of my project, usually with `.dev` extens
 
 ## Browser Sync
 
-Browser Sync is a god-send for web developer. It synchronize your actions like scrolling and button-click on multiple devices including your Android, iPhone, iPad, etc.
+[Browser Sync]((https://www.browsersync.io/)) is a god-send for web developer. It synchronize your actions like scrolling and button-click on multiple devices including your Android, iPhone, iPad, etc.
 
-For installation and how to run, follow the guide on their [page](https://www.browsersync.io/).
+For installation and how to run, follow the guide below:
+
+1. Install it with `npm install -g browser-sync`.
+1. **For Static Sites**: run `browser-sync start --server --files "css/*.css/js/*.js/"`
+1. **For Dynamic Sites**: create virtual host and run `browser-sync start --proxy "my-site.dev" --files "css/*.css/js/*.js/"`
 
 But first, you need to configure your WAMP to allow access from your other devices. Go to `C:\wamp64\bin\apache\apache2.4.17\conf\extra` and edit `httpd-vhosts.conf`. Look for the virtual host that you want to access and change `Require local` to `Require all granted`.
