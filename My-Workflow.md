@@ -18,7 +18,7 @@ I always set new virtual host for each of my project, usually with `.dev` extens
 
 ## Browser Sync
 
-[Browser Sync]((https://www.browsersync.io/)) is a god-send for web developer. It synchronize your actions like scrolling and button-click on multiple devices including your Android, iPhone, iPad, etc.
+[Browser Sync](https://www.browsersync.io/) is a god-send for web developer. It synchronize your actions like scrolling and button-click on multiple devices including your Android, iPhone, iPad, etc.
 
 For installation and how to run, follow the guide below:
 
