@@ -26,4 +26,4 @@ For installation and how to run, follow the guide below:
 1. **For Static Sites**: run `browser-sync start --server --files "css/*.css/js/*.js/"`
 1. **For Dynamic Sites**: create virtual host and run `browser-sync start --proxy "my-site.dev" --files "css/*.css/js/*.js/"`
 
-But first, you need to configure your WAMP to allow access from your other devices. Go to `C:\wamp64\bin\apache\apache2.4.17\conf\extra` and edit `httpd-vhosts.conf`. Look for the virtual host that you want to access and change `Require local` to `Require all granted`.
+But first, you need to configure your WAMP's permission. Go to "C:\wamp64\bin\apache\apache2.4.17\conf\extra" and edit **httpd-vhosts.conf**. Look for the virtual host that you want to access and change "Require local" to "Require all granted".
