@@ -2,13 +2,13 @@ Most of the time I'm developing WordPress project and here's my setup:
 
 - **OS**: Windows 10 64-bit
 - **Code Editor**: [Atom](https://atom.io/)
-- **PHP Server**: [Wamp 3 64-bit](http://www.wampserver.com/en/) (I might move to 32-bit because it can switch to older PHP version for testing).
-- **Node**: 5.4.1 (Don't install v6.x, it's not stable)
-- **Debugging**: [Browser Sync](https://www.browsersync.io/) to debug the site on multiple devices at once.
+- **Repository**: [Bitbucket](https://bitbucket.org) - FREE private repo! Who else is this nice?
+- **PHP Server**: [Wamp 3 64-bit](http://www.wampserver.com/en/) - I might move to 32-bit because it can switch to older PHP version for testing.
+- **Node**: 5.4.1 (Don't install v6.x, it's not stable).
 
-## WAMP Virtual Host
+## Localhost Setup
 
-I always set new virtual host for each of my project, usually with `.dev` extension like `my-site.dev`. Here's the step on how to set it up:
+I always set new **Virtual Host** for each of my project, usually with `.dev` extension like `my-site.dev`. Here's the step on how to set it up:
 
 1. Click WAMP tray icon > Localhost. It will open a webpage.
 1. In the "Tools" section, click "Add a virtual host".
@@ -16,7 +16,7 @@ I always set new virtual host for each of my project, usually with `.dev` extens
 1. Right-click WAMP tray icon > Tools > Restart DNS
 1. Done!
 
-## Browser Sync
+## Debugging CSS
 
 [Browser Sync](https://www.browsersync.io/) is a god-send for web developer. It synchronize your actions like scrolling and button-click on multiple devices including your Android, iPhone, iPad, etc.
 
@@ -27,3 +27,31 @@ For installation and how to run, follow the guide below:
 1. **For Dynamic Sites**: create virtual host and run `browser-sync start --proxy "my-site.dev" --files "css/*.css/js/*.js/"`
 
 But first, you need to configure your WAMP's permission. Go to "C:\wamp64\bin\apache\apache2.4.17\conf\extra" and edit **httpd-vhosts.conf**. Look for the virtual host that you want to access and change "Require local" to "Require all granted".
+
+## Deployment
+
+I uses Bitbucket Pipeline which automate a FTP upload whenever I commit my repository. I know FTP [isn't the sexiest way](https://css-tricks.com/deploying-bitbucket-wordpress/), but it's the simplest way.
+
+Here's how to setup the pipeline to do this:
+
+1. Go to **Your-repo > Pipelines**. Enable it there.
+1. Go to **Your-repo > Settings > Environment Variables**. Create two new variables: FTP_USERNAME and FTP_PASSWORD, don't forget to tick "Secure" for password. Alternatively, you can set global variables by clicking your **avatar at top-right > Bitbucket Settings > Environment Variables**
+1. Create new file in your repo's root named `bitbucket-pipelines.yml` with this content:  
+    ```
+    image: mwienk/docker-git-ftp
+
+    pipelines:
+      default:
+        - step:
+            script:
+              - git ftp init --user $FTP_USERNAME --passwd $FTP_PASSWORD ftp://www.mydomain.com/your-project/directory
+    ```
+
+1. Customize the path where you want to upload the repo. The format is `ftp://<your-ftp-domain>/<project-dir>`. Project-dir should begin where you land. To check this, login with Filezilla.  
+**EXAMPLE**: Upon connecting you landed on `/var/www/`. From there, you found your project at `/var/www/public-html/wp-content/themes/my-project`. Since it starts at `/var/www/`, exclude that. So your **project-dir** is `public-html/wp-content/themes/my-project`.
+
+1. After your first commit, you need to change `git ftp init` to `git ftp push` so it only uploads the file that is modified.
+
+1. That's it! You can check the log whether successful or not in your Bitbucket's repo.
+
+Also it's important to note that Pipeline quota is limited. You can check your usage by going to **Top-right Avatar > Bitbucket Settings > Pipelines Usage**
