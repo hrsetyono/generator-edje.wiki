@@ -20,7 +20,11 @@ I always set new **Virtual Host** for each of my project, usually with `.dev` ex
 
 [Browser Sync](https://www.browsersync.io/) is a god-send for web developer. It synchronize your actions like scrolling and button-click on multiple devices including your Android, iPhone, iPad, etc.
 
-First, you need to grant permission in WAMP. Go to "C:\wamp64\bin\apache\apache2.4.17\conf\extra" and open **httpd-vhosts.conf**. Look for the virtual host that you want to access and change `Require local` to `Require all granted`.
+First, you need to grant **permission** in WAMP:
+
+1. Go to "C:\wamp64\bin\apache\apache2.4.17\conf\extra" and open **httpd-vhosts.conf**.
+1. Look for the virtual host that you want to access and change `Require local` to `Require all granted`.
+1. Restart your WAMP and toggle your comp's WiFi.
 
 Next, follow these installation guide:
 
@@ -28,6 +32,8 @@ Next, follow these installation guide:
 1. Open "package.json" (inside our template) and edit `remote-debug` script with your Virtual Host name.
 1. Run it with `npm run remote-debug`. IP address will be shown for you to type in your phone / tablet.
 1. Now your action is synchronized between device. Except refresh...
+
+Sometimes you'll get "Page can't be accessed" error on your external device. Try disabling your anti virus or toggling your comp's WiFi.
 
 ## Deployment
 
