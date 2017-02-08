@@ -20,7 +20,7 @@ I always set new **Virtual Host** for each of my project, usually with `.dev` ex
 
 [Browser Sync](https://www.browsersync.io/) is a god-send for web developer. It synchronize your actions like scrolling and button-click on multiple devices including your Android, iPhone, iPad, etc.
 
-First, you need to grant permission in WAMP. Go to "C:\wamp64\bin\apache\apache2.4.17\conf\extra" and open **httpd-vhosts.conf**. Look for the virtual host that you want to access and change "Require local" to "Require all granted".
+First, you need to grant permission in WAMP. Go to "C:\wamp64\bin\apache\apache2.4.17\conf\extra" and open **httpd-vhosts.conf**. Look for the virtual host that you want to access and change `Require local` to `Require all granted`.
 
 Next, follow these installation guide:
 
