@@ -1,9 +1,8 @@
-I have been recommending [Webfaction Hosting](https://www.webfaction.com/) to my friends and clients over the past 5 years. The first thing that attracts me is how it support all languages like Ruby, Python, NodeJS, etc. 
-
-Recently I found out about free SSL to make your site into HTTPS. Here's how you do it in Webfaction:
+I have been recommending [Webfaction Hosting](https://www.webfaction.com/) to my friends and clients over the past 5 years. The first thing that attracts me is how it support all languages like Ruby, Python, NodeJS, etc.
+Recently I found out about free SSL to make your site into HTTPS. Here's how you set it in Webfaction:
 
 ## SETUP - Only once
-
+ 
 1. Connect to Webfaction via SSH (if you're on Windows and don't know how, [click here](#SSH-on-Windows))
 
     ```
@@ -26,15 +25,43 @@ Recently I found out about free SSL to make your site into HTTPS. Here's how you
     }
     ```
 
-1. Apply that function by running this command:
-   
-   ```
-   source $HOME/.bash_profile
-   ```
+1. Apply that function by running this command: `source $HOME/.bash_profile`
 
-Done, you can start getting the license.
+1. Create a **dummy Webfaction email** for Let's Encrypt registration. You can use any domain, doesn't have to be the one you want to put the SSL on. Then set forwarding to your main email.
 
-## Getting SSL License
+1. Create a folder named **le_config** in **/home/username/**
+
+1. Done, you can start getting the license.
+
+## GETTING SSL LICENSE - Do this for every site
+
+1. We assume you already have normal non-encrypted site running.
+
+1. Create a new file **yoursite.yml** inside **/le_config** containing the config like seen below. Don't forget to change the value to fit yours.
+
+    ```
+    key_size: 4096
+    # We need an ACME server to talk to, see github.com/letsencrypt/boulder
+    endpoint: 'https://acme-v01.api.letsencrypt.org/'
+    domains: ['yoursite.com', 'www.yoursite.com']
+    public: '~/webapps/yoursite/'
+    output_dir: '~/le_certs/'
+    letsencrypt_account_email: 'dummy@yoursite.com'
+    api_url: 'https://api.webfaction.com/'
+    username: 'wf_username'
+    password: 'wf_password'
+    servername: ''
+    cert_name: ''
+    ```
+
+1. Open SSH and run this command: `letsencrypt_webfaction --config ~/le_config/yoursite.yml`
+
+1. Wait a few min until you can type in the command again. Then open Webfaction > Domain/Websites > SSL. If success, you will see your license there.
+
+1. Create a new Website with the same name but appended "_ssl" like **yoursite_ssl**. Set to Encrypted and choose the license. Set the same domain name and Reuse existing application.
+
+1. Done! now you can access your site as HTTPS. If you're using WordPress, change your site URL in Settings > General.
+
 
 ## SSH on Windows
 
