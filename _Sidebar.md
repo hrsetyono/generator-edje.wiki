@@ -23,6 +23,10 @@
 1. [(Jetpack) Share Buttons](Jetpack-Share-Buttons)
 1. [(Jetpack) Carousel](Jetpack-Carousel)
 
+**WOOCOMMERCE**
+
+1. [Introduction](WooCommerce)
+
 **EMAIL**
 
 1. [Introduction](Email)
