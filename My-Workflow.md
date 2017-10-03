@@ -16,7 +16,7 @@ I always set new **Virtual Host** for each of my project, usually with `.dev` ex
 1. Right-click WAMP tray icon > Tools > Restart DNS
 1. Done!
 
-## Debugging CSS
+## Debugging in Mobile
 
 [Browser Sync](https://www.browsersync.io/) is a god-send for web developer. It synchronize your actions like scrolling and button-click on multiple devices including your Android, iPhone, iPad, etc.
 
