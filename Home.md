@@ -12,7 +12,7 @@ Available templates are:
 
 ## Installation
 
-1. Install [Node JS](https://nodejs.org/en/).
+1. Install [Node JS v5.4.1](https://nodejs.org/en/blog/release/v5.4.1/).
 
 1. Run the command `npm install -g yo` then `npm install -g generator-edje`.
 
