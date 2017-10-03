@@ -12,13 +12,20 @@ Available templates are:
 
 ## Installation
 
-1. Install [Node JS v5.4.1](https://nodejs.org/en/blog/release/v5.4.1/).
+1. Install [Node JS v5.4.1](https://github.com/hrsetyono/edje/wiki#installation).
 
-1. Run the command `npm install -g yo` then `npm install -g generator-edje`.
+1. There are 4 global packages required. Run these commands below one by one.
 
-1. If you are on Windows, add `NODE_PATH` to your System Variable, set it to the `npm` directory. By default it should be in `C:/Users/yourname/AppData/Roaming/npm/node_modules`
+    ```
+    npm install -g node-sass@3.4.2
+    npm install -g edje
+    npm install -g yo
+    npm install -g generator-edje
+    ```
 
-1. Test whether it's successfully installed by running the command `yo`. If not found, try restarting your PC and double-check your `NODE_PATH`.
+1. If you are on Windows, add **NODE_PATH** to your System Variable and set it to **%AppData%/npm/node_modules**.
+
+1. Test whether it's successfully installed by running the command `npm`. If not found, try restarting your PC and double-check your `NODE_PATH`. If still doesn't work, run these [4 commands](http://stackoverflow.com/a/9588052/1318622) one by one.
 
 
 ## Getting Started
