@@ -15,8 +15,9 @@ Cordova / Phonegap is a tool to convert HTML into Mobile app. Here's how to inst
 
 ## Project Setup
 
-1. Open your project in command line, type `cordova platform add android`. It will create **node_modules** folder inside your project.
-1. Then type `cordova prepare android` and finally type `cordova build android`.
+1. Open your project in command line, type `cordova platform add android`.
+1. Then type `cordova prepare android`.
+1. Compile your project with `cordova build android`.
 1. In Android Studio, Go to **File > New > Import Project**. Select `/platforms/android/build.gradle` and import it.
-1. Wait for it to compile and click *Run > Run android**.
-1. Done, your app will appear in the emulator or your device if connected via cable. You can also find the APK in `platforms\android\build\outputs\apk`
+1. Go to *Run > Run android**.
+1. Done, your app will appear in the emulator or your connected device. You can also find the APK in `platforms\android\build\outputs\apk`
