@@ -33,4 +33,4 @@
 
 **CORDOVA / PHONEGAP**
 
-1. [Installation](Cordova-Installation)
+1. [Setup](Cordova-Setup)
