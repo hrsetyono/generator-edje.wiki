@@ -31,3 +31,13 @@ function my_change_admin_color($color) {
   }
 }
 ```
+
+## Fix can't change User Roles
+
+This bug happened when you use site duplicator plugin. Follow these steps to fix it:
+
+1. Go into your database.
+1. Check `wp_blogs` table and look for your Multisite Blog ID . I will use 99 as an example.
+1. Go to this table: wp_##_options (wp_99_options) — you will have a table for each blog
+1. Find the record where option_name = wp_user_roles
+1. Change the text wp_user_roles to wp_##_user_roles ("wp_99_user_roles")
