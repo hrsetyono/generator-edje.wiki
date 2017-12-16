@@ -42,6 +42,7 @@ Now onto the CSS and JS:
 
 ```js
 jQuery( '.toggle-readmore' ).on( 'click', function() {
+  // change the closest() to the article wrapper
   $( this ).closest( 'div' ).find( '.post-readmore' ).addClass( 'post-readmore--active' );
   $( this ).hide();
 });
