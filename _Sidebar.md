@@ -18,6 +18,7 @@
 1. [Introduction](WordPress)
 1. [Multisite](WordPress-Multisite)
 1. [PageSpeed Score](PageSpeed-Score)
+1. [(Timber) Read More Tag ](Read-More-Tag)
 1. [(Timber) Password-protected Post]((Timber)-Password-protected-Post)
 1. [(Jetpack) Social Menu](Jetpack-Social-Menu)
 1. [(Jetpack) Infinite Scrolling](Jetpack-Infinite-Scroll)
