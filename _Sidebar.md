@@ -4,6 +4,7 @@
 1. [Installation](https://github.com/hrsetyono/generator-edje/wiki#installation)
 1. [Getting Started](https://github.com/hrsetyono/generator-edje/wiki#getting-started)
 1. [My Workflow](My-Workflow)
+1. [Common Browser Fix](Common-Browser-Fix)
 
 **SERVER**
 
