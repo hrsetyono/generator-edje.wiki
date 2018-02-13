@@ -15,5 +15,5 @@ $employees = array(
 
 $i = array_search( 'Sarah', array_column( $employees, 'name' ) );
 
-echo $i; // "1"
+echo $i; // 1
 ```
