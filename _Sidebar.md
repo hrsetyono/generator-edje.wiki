@@ -13,6 +13,7 @@
 **PHP**
 
 1. [PHP Compatibility with other Version](PHP-Compatibility-with-other-Version)
+1. [PHP Common Functions](PHP-Common-Functions)
 
 **WORDPRESS**
 
