@@ -1,6 +1,6 @@
 ### Array Key Search
 
-Search the multi-dimensional array with a key (PHP 5.5+).
+(PHP 5.5+) Search the multi-dimensional array with a key.
 
 ```php
 $found_index = array_search( $needle, array_column( $array, $key ) );
