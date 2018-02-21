@@ -30,6 +30,7 @@
 **WOOCOMMERCE**
 
 1. [Introduction](WooCommerce)
+1. [Recommended Settings](WC-Recommended-Settings)
 
 **EMAIL**
 
