@@ -39,4 +39,3 @@
 **PWA / Progressive Web App**
 
 1. [Introduction](Progressive-Web-App)
-1. [Demo App with self-install WordPress](Demo-App-with-self-install-WordPress)
