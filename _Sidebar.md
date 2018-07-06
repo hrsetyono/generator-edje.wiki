@@ -36,6 +36,7 @@
 
 1. [Introduction](Email)
 
-**CORDOVA / PHONEGAP**
+**PWA / Progressive Web App**
 
-1. [Setup](Cordova-Setup)
+1. [Introduction](Progressive-Web-App)
+1. [Demo App with self-install WordPress](Demo-App-with-self-install-WordPress)
