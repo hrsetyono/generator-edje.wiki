@@ -15,6 +15,13 @@ You **can't prevent an `<img>` tag** from being loaded via CSS. But you can by u
 
 ## 1. Wrap both in media query
 
+```html
+<div class="banner-wrapper">
+  <div class="desktop-banner"></div>
+  <div class="mobile-banner"></div>
+</div>
+```
+
 ```scss
 .desktop-banner {
   @include above( s ) {
@@ -38,10 +45,10 @@ This way, you need to create a parent container for each banner first:
 ```html
 <div class="banner-wrapper">
   <div class="hide-for-s">
-    <img src="/img/desktop-banner.jpg" class="desktop-banner">
+    <div class="desktop-banner"></div>
   </div>
   <div class="hide-for-l">
-    <img src="/img/desktop-banner.jpg" class="mobile-banner">
+    <div class="mobile-banner"></div>
   </div>
 </div>
 ```
@@ -57,3 +64,28 @@ This way, you need to create a parent container for each banner first:
 ```
 
 If you hide the `.desktop-banner` instead of the wrapper, the image will still load.
+
+## 3. Set Background Image to "none"
+
+This is useful when you set the background with inline style and don't want to create a wrapper.
+
+```html
+<div class="banner-wrapper">
+  <div style="background-image: url('/img/desktop-banner.jpg');" class="desktop-banner"></div>
+  <div style="background-image: url('/img/mobile-banner.jpg');" class="mobile-banner"></div>
+</div>
+```
+
+```scss
+.desktop-banner {
+  @include below( s ) {
+    background-image: none !important; // need !important to override inline css
+  }
+}
+
+.mobile-banner {
+  @include above( s ) {
+    background-image: none !important;
+  }
+}
+```
