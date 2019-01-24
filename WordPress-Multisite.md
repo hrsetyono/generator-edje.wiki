@@ -41,3 +41,19 @@ This bug happened when you use site duplicator plugin. Follow these steps to fix
 1. Go to this table: wp_##_options (wp_99_options) — you will have a table for each blog
 1. Find the record where option_name = wp_user_roles
 1. Change the text wp_user_roles to wp_##_user_roles ("wp_99_user_roles")
+
+## Set Site-Not-Found URL
+
+When someone visits a subdomain that doesn't exists, WordPress will redirect them to Signup page.
+
+To change where user is redirected to, add this snippet in **wp-config.php**:
+
+```php
+define( 'NOBLOGREDIRECT', 'http://mysite.com/' );
+```
+
+Then add this in **functions.php** to prevent redirecting 404 page to NOBLOGREDIRECT url.
+
+```php
+remove_action( 'template_redirect', 'maybe_redirect_404' );
+```
