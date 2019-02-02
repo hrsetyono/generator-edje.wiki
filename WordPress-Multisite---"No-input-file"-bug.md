@@ -54,4 +54,4 @@ Do the following to fix this:
 
 That's all! You just need to wait a few minute for the changes to be applied.
 
-> **NOTE**: Renaming multisite will also cause Cookie problem, [Read here for the fix](https://github.com/hrsetyono/generator-edje/wiki/WordPress-Multisite#fix-cant-login-due-to-cookie-problem)
+> **NOTE**: Renaming multisite may also cause Cookie problem, [Read here for the fix](https://github.com/hrsetyono/generator-edje/wiki/WordPress-Multisite#fix-cant-login-due-to-cookie-problem)
