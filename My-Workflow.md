@@ -1,20 +1,38 @@
-Most of the time I'm developing WordPress project and here's my setup:
+**TABLE OF CONTENTS**
+
+1. [Overview](#overview)
+1. [WAMP Localhost]
+
+## Overview
+
+Most of the time I'm developing WordPress project and here's my setup
 
 - **OS**: Windows 10 64-bit
-- **Code Editor**: [Atom](https://atom.io/)
-- **Repository**: [Bitbucket](https://bitbucket.org) - FREE private repo! Who else is this nice?
-- **PHP Server**: [Wamp 3 64-bit](http://www.wampserver.com/en/) - I might move to 32-bit because it can switch to older PHP version for testing.
-- **Node**: 5.4.1 (Don't install v6.x, it's not stable).
+- **Editor**: [Visual Studio Code](https://code.visualstudio.com/)
+- **Repository**: [Bitbucket](https://bitbucket.org)
+- **PHP Server**: [Wamp 3 32-bit](http://www.wampserver.com/en/) - Only 32-bit version allows you to switch PHP version.
+- **Node**: 8.11.x
 
-## Localhost Setup
+## WAMP Localhost
 
-I always set new **Virtual Host** for each of my project, usually with `.dev` extension like `my-site.dev`. Here's the step on how to set it up:
+I always set new **Virtual Host** for each of my project, usually with `.test` extension like `my-site.test`. Here's the step on how to set it up:
 
 1. Click WAMP tray icon > Localhost. It will open a webpage.
 1. In the "Tools" section, click "Add a virtual host".
 1. Type in the name of the host and paste in your project root path.
 1. Right-click WAMP tray icon > Tools > Restart DNS
 1. Done!
+
+## Visual Studio Code
+
+- **Theme**: Pacific (by Henner Setyono)
+- **Extensions**: Sass (by Robin Bentley), Twig (by whatwedo)
+
+## NPM Global Packages
+
+- `browser-sync`
+- `yo` and `yeoman-generator`
+- `node-sass`
 
 ## Debugging in Mobile
 
