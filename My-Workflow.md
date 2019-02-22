@@ -1,7 +1,13 @@
 **TABLE OF CONTENTS**
 
 1. [Overview](#overview)
-1. [WAMP Localhost]
+1. [WAMP Localhost](#wamp-localhost)
+1. [Visual Studio Code](#visual-studio-code)
+1. [NPM Global Packages](#npm-global-packages)
+1. [Debugging in Mobile](#debugging-in-mobile)
+1. [Deployment](#deployment)
+
+------
 
 ## Overview
 
