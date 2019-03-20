@@ -13,6 +13,21 @@ define('COOKIEPATH', '');
 define('SITECOOKIEPATH', '');
 ```
 
+## Fix redirect loop after login
+
+This issue sometimes arise after you copy a multisite to Local or Live installation.
+
+Luckily the solution is very easy: Clear your cookies.
+
+Here's how you do it in Chrome:
+
+1. Open DevTools (F12) in the troubling site.
+1. Click "Application" tab.
+1. Look for "Cookies" in the sidebar, expand it and you will see your site's name.
+1. Right-click on it and choose "Clear".
+
+Done!
+
 ## Different Admin Color for each Site
 
 Helps reminding you which site you are editing right now.
