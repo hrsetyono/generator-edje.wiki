@@ -1,6 +1,8 @@
 [Multisite](https://codex.wordpress.org/Create_A_Network) is a convenient way to manage different sites that shared the same theme or plugin. Here's some **tips** to improve the experience:
 
-## Fix can't login due to Cookie problem
+## Fix ERROR: Cookies are Blocked when signing in
+
+![Cookies are Blocked](https://cdn.pixelstudio.id/wp/wp-login-error-cookie.png)
 
 Sometimes you can't login to new sites due to cookie problem. Adding this code to **wp-config** will fix it:
 
