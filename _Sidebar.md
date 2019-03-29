@@ -18,15 +18,7 @@
 **WORDPRESS**
 
 1. [Introduction](WordPress)
-1. [Multisite](WordPress-Multisite)
-1. [Multisite - "No input file specified" bug](WordPress-Multisite---"No-input-file"-bug)
 1. [PageSpeed Score](PageSpeed-Score)
-1. [(Timber) Read More Tag ](Read-More-Tag)
-1. [(Timber) Password-protected Post]((Timber)-Password-protected-Post)
-1. [(Jetpack) Social Menu](Jetpack-Social-Menu)
-1. [(Jetpack) Infinite Scrolling](Jetpack-Infinite-Scroll)
-1. [(Jetpack) Share Buttons](Jetpack-Share-Buttons)
-1. [(Jetpack) Carousel](Jetpack-Carousel)
 
 **WOOCOMMERCE**
 
